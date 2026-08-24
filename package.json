@@ -1,0 +1,15 @@
+{
+  "name": "rerunway-coming-soon",
+  "version": "1.0.0",
+  "description": "Re-Runway coming-soon page with an Express + Neon Postgres backend for the signup / work-with-us form",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2"
+  }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Re-Runway — the vault opens soon</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="#" class="logo">Re-Runway</a>
+  <div class="nav-right">
+    <span class="nav-tag">LAUNCHING SOON</span>
+    <a href="#collab" class="cart-btn neo-shadow_blk">
+      <span class="material-symbols-outlined">handshake</span>
+      <span>WORK WITH US</span>
+    </a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-tag">VERIFIED DEADSTOCK · EXPORT SURPLUS</span>
+    <h1 class="hero-title" id="headline">Site's still in the warehouse.</h1>
+    <p class="hero-subtitle" id="subhead">Give it a sec. We're unpacking the good stuff.</p>
+
+    <div class="dial-card">
+      <div class="dial-labels">
+        <span class="from">WAREHOUSE</span>
+        <span class="to" id="dialEnd">RUNWAY</span>
+      </div>
+      <div class="dial-wrap">
+        <span class="dial-tag" id="dialTag" style="left:0%">boxed</span>
+        <input type="range" id="dial" min="0" max="100" value="0" step="1"
+               aria-label="Drag from warehouse to runway" aria-valuetext="boxed">
+      </div>
+
+      <div class="dial-footer">
+        <a class="dial-cta neo-shadow_blk" id="cta" href="#">
+          <span class="material-symbols-outlined" id="ctaIcon">hourglass_top</span>
+          <span id="ctaLabel">Fine, I'll wait.</span>
+        </a>
+        <span class="stamp" id="stamp"><span class="material-symbols-outlined" style="font-size:14px;">verified</span>VERIFIED</span>
+      </div>
+
+      <div class="contacts" id="contacts">
+        <a href="mailto:hello@rerunway.in"><span class="material-symbols-outlined" style="font-size:16px;">mail</span>hello@rerunway.in</a>
+        <a href="https://instagram.com/rerunway" target="_blank" rel="noopener"><span class="material-symbols-outlined" style="font-size:16px;">photo_camera</span>Instagram</a>
+        <a href="https://rerunway.in" target="_blank" rel="noopener"><span class="material-symbols-outlined" style="font-size:16px;">link</span>rerunway.in</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="footer-newsletter" id="collab">
+  <div class="footer-newsletter-inner" style="align-items:flex-start;">
+    <div class="footer-newsletter-copy">
+      <span class="hero-tag">OPEN CALL</span>
+      <h2 class="footer-newsletter-title">Wanna work with us?</h2>
+      <p class="footer-newsletter-sub">We're building Re-Runway from the racks up, and we're looking for people who get the vision — not just a payroll. Here's where you could fit in:</p>
+
+      <div class="collab-roles">
+        <p class="collab-roles-label">What can you bring?</p>
+        <div class="role-pill-row" role="group" aria-label="Areas you'd like to help with">
+          <button class="role-pill" type="button" data-role="Clothing design" aria-pressed="false">
+            <span class="material-symbols-outlined">checkroom</span>Cloth design
+          </button>
+          <button class="role-pill" type="button" data-role="Graphic design" aria-pressed="false">
+            <span class="material-symbols-outlined">brush</span>Graphic design
+          </button>
+          <button class="role-pill" type="button" data-role="Material design / UI" aria-pressed="false">
+            <span class="material-symbols-outlined">widgets</span>Material design
+          </button>
+          <button class="role-pill" type="button" data-role="Concepts" aria-pressed="false">
+            <span class="material-symbols-outlined">lightbulb</span>Concepts
+          </button>
+          <button class="role-pill" type="button" data-role="Marketing" aria-pressed="false">
+            <span class="material-symbols-outlined">campaign</span>Marketing ideas
+          </button>
+          <button class="role-pill" type="button" data-role="Content creation" aria-pressed="false">
+            <span class="material-symbols-outlined">videocam</span>Content creator
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <form id="newsletterForm" novalidate>
+        <div class="collab-extra">
+          <input class="search-input" type="email" placeholder="YOUR EMAIL" required id="newsletterEmail">
+          <input class="search-input" type="text" placeholder="PORTFOLIO / INSTAGRAM" id="portfolioLink">
+        </div>
+        <button class="cart-btn neo-shadow_blk footer-newsletter-btn" type="submit" style="width:100%; justify-content:center;">
+          <span>COUNT ME IN</span>
+        </button>
+      </form>
+      <p class="inline-message success" id="newsletterMsg" style="display:none;">Got it — we'll be in touch. Keep an eye on your inbox.</p>
+    </div>
+  </div>
+</section>
+
+<section class="footer-bottom">
+  <p class="footer-copyright">© <span id="year">2026</span> Re-Runway. All rights reserved.</p>
+  <div class="footer-socials">
+    <a href="https://instagram.com/rerunway" target="_blank" rel="noopener noreferrer" class="footer-social-btn neo-shadow_blk" aria-label="Instagram">
+      <span class="material-symbols-outlined">photo_camera</span>
+    </a>
+    <a href="https://twitter.com/rerunway" target="_blank" rel="noopener noreferrer" class="footer-social-btn neo-shadow_blk" aria-label="X / Twitter">
+      <span class="material-symbols-outlined">tag</span>
+    </a>
+    <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="footer-social-btn neo-shadow_blk" aria-label="WhatsApp">
+      <span class="material-symbols-outlined">chat</span>
+    </a>
+  </div>
+</section>
+
+<script src="index.js"></script>
+
+</body>
+</html>
